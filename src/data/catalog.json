@@ -1,0 +1,308 @@
+{
+  "departments": [
+    {
+      "id": "cardiology",
+      "name": "Cardiology",
+      "description": "Heart & vascular care",
+      "icon": "HeartPulse",
+      "color": "rose",
+      "searches": 186
+    },
+    {
+      "id": "orthopaedics",
+      "name": "Orthopaedics",
+      "description": "Bones, joints & movement",
+      "icon": "Bone",
+      "color": "amber",
+      "searches": 142
+    },
+    {
+      "id": "neurology",
+      "name": "Neurology",
+      "description": "Brain & nerve health",
+      "icon": "Brain",
+      "color": "violet",
+      "searches": 118
+    },
+    {
+      "id": "dermatology",
+      "name": "Dermatology",
+      "description": "Skin, hair & nails",
+      "icon": "Sparkles",
+      "color": "sky",
+      "searches": 104
+    },
+    {
+      "id": "paediatrics",
+      "name": "Paediatrics",
+      "description": "Care for children",
+      "icon": "Baby",
+      "color": "mint",
+      "searches": 97
+    },
+    {
+      "id": "general-medicine",
+      "name": "General Medicine",
+      "description": "Everyday health concerns",
+      "icon": "Stethoscope",
+      "color": "blue",
+      "searches": 164
+    }
+  ],
+  "doctors": [
+    {
+      "id": "ananya-mehta",
+      "name": "Dr. Ananya Mehta",
+      "specialty": "Cardiology",
+      "department": "cardiology",
+      "degree": "MBBS, MD, DM (Cardiology)",
+      "experience": 14,
+      "rating": 4.9,
+      "reviews": 128,
+      "fee": 900,
+      "languages": [
+        "English",
+        "Hindi"
+      ],
+      "types": [
+        "In-clinic",
+        "Video consult"
+      ],
+      "days": [
+        1,
+        3,
+        5,
+        6
+      ],
+      "slots": [
+        "09:30 AM",
+        "10:15 AM",
+        "11:00 AM",
+        "04:00 PM"
+      ],
+      "initials": "AM",
+      "color": "peach",
+      "bio": "Specialises in preventive cardiology, hypertension and heart health for adults."
+    },
+    {
+      "id": "arjun-sharma",
+      "name": "Dr. Arjun Sharma",
+      "specialty": "Orthopaedics",
+      "department": "orthopaedics",
+      "degree": "MBBS, MS (Orthopaedics)",
+      "experience": 11,
+      "rating": 4.8,
+      "reviews": 96,
+      "fee": 750,
+      "languages": [
+        "English",
+        "Hindi"
+      ],
+      "types": [
+        "In-clinic"
+      ],
+      "days": [
+        1,
+        2,
+        4,
+        6
+      ],
+      "slots": [
+        "10:00 AM",
+        "11:30 AM",
+        "02:30 PM",
+        "05:00 PM"
+      ],
+      "initials": "AS",
+      "color": "sand",
+      "bio": "Treats sports injuries, joint pain and mobility concerns with a patient-first approach."
+    },
+    {
+      "id": "priya-nair",
+      "name": "Dr. Priya Nair",
+      "specialty": "Dermatology",
+      "department": "dermatology",
+      "degree": "MBBS, MD (Dermatology)",
+      "experience": 9,
+      "rating": 4.9,
+      "reviews": 143,
+      "fee": 700,
+      "languages": [
+        "English",
+        "Hindi",
+        "Malayalam"
+      ],
+      "types": [
+        "In-clinic",
+        "Video consult"
+      ],
+      "days": [
+        0,
+        2,
+        3,
+        5
+      ],
+      "slots": [
+        "09:00 AM",
+        "12:15 PM",
+        "03:00 PM",
+        "04:30 PM"
+      ],
+      "initials": "PN",
+      "color": "lavender",
+      "bio": "Helps patients with acne, skin allergies, hair concerns and everyday skin care."
+    },
+    {
+      "id": "rohan-kapoor",
+      "name": "Dr. Rohan Kapoor",
+      "specialty": "Neurology",
+      "department": "neurology",
+      "degree": "MBBS, MD, DM (Neurology)",
+      "experience": 16,
+      "rating": 4.8,
+      "reviews": 112,
+      "fee": 1000,
+      "languages": [
+        "English",
+        "Hindi"
+      ],
+      "types": [
+        "In-clinic",
+        "Video consult"
+      ],
+      "days": [
+        1,
+        2,
+        4,
+        5
+      ],
+      "slots": [
+        "10:30 AM",
+        "12:00 PM",
+        "03:30 PM",
+        "05:15 PM"
+      ],
+      "initials": "RK",
+      "color": "blue",
+      "bio": "Focuses on headaches, nerve disorders and long-term neurological care."
+    },
+    {
+      "id": "sana-khan",
+      "name": "Dr. Sana Khan",
+      "specialty": "Paediatrics",
+      "department": "paediatrics",
+      "degree": "MBBS, MD (Paediatrics)",
+      "experience": 12,
+      "rating": 4.9,
+      "reviews": 175,
+      "fee": 650,
+      "languages": [
+        "English",
+        "Hindi",
+        "Urdu"
+      ],
+      "types": [
+        "In-clinic",
+        "Video consult"
+      ],
+      "days": [
+        0,
+        1,
+        3,
+        4,
+        6
+      ],
+      "slots": [
+        "09:45 AM",
+        "11:15 AM",
+        "02:00 PM",
+        "04:45 PM"
+      ],
+      "initials": "SK",
+      "color": "mint",
+      "bio": "Provides compassionate care for children, from routine checkups to common illnesses."
+    },
+    {
+      "id": "vikram-rao",
+      "name": "Dr. Vikram Rao",
+      "specialty": "General Medicine",
+      "department": "general-medicine",
+      "degree": "MBBS, MD (General Medicine)",
+      "experience": 18,
+      "rating": 4.7,
+      "reviews": 204,
+      "fee": 600,
+      "languages": [
+        "English",
+        "Hindi",
+        "Marathi"
+      ],
+      "types": [
+        "In-clinic",
+        "Video consult"
+      ],
+      "days": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "slots": [
+        "09:00 AM",
+        "10:45 AM",
+        "01:30 PM",
+        "06:00 PM"
+      ],
+      "initials": "VR",
+      "color": "sage",
+      "bio": "A trusted first point of care for fever, chronic conditions and wellness visits."
+    }
+  ],
+  "announcements": [
+    {
+      "title": "Health check-up camp",
+      "detail": "Complimentary BP and sugar screening every Saturday",
+      "tag": "Community care"
+    },
+    {
+      "title": "Extended evening OPD",
+      "detail": "General Medicine now available until 7:00 PM",
+      "tag": "New hours"
+    }
+  ],
+  "sampleActivity": {
+    "departments": {
+      "cardiology": 186,
+      "general-medicine": 164,
+      "orthopaedics": 142,
+      "neurology": 118,
+      "dermatology": 104,
+      "paediatrics": 97
+    },
+    "doctors": {
+      "ananya-mehta": 92,
+      "vikram-rao": 81,
+      "priya-nair": 74,
+      "sana-khan": 68,
+      "arjun-sharma": 54,
+      "rohan-kapoor": 48
+    },
+    "windows": {
+      "Morning": 214,
+      "Afternoon": 147,
+      "Evening": 183
+    },
+    "weeklyQueueWait": [22, 26, 24, 31, 29, 36, 20],
+    "weekly": [
+      42,
+      57,
+      49,
+      68,
+      62,
+      76,
+      53
+    ]
+  }
+}
